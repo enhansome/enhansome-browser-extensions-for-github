@@ -18,7 +18,7 @@
             "open_issues": 22,
             "owner": "freaktechnik",
             "repo": "advanced-github-notifier",
-            "stars": 81,
+            "stars": 82,
             "topics": [
               "firefox-extension",
               "github",
@@ -180,7 +180,7 @@
             "open_issues": 65,
             "owner": "softvar",
             "repo": "enhanced-github",
-            "stars": 2407,
+            "stars": 2408,
             "topics": [
               "chrome-browser",
               "chrome-extension",
@@ -658,7 +658,7 @@
             "language": "JavaScript",
             "license": "GPL-3.0",
             "last_commit": "2024-10-20T11:59:33Z",
-            "open_issues": 9,
+            "open_issues": 8,
             "owner": "delucis",
             "repo": "github-to-linear",
             "stars": 31,
@@ -847,7 +847,7 @@
             "open_issues": 29,
             "owner": "NirmalScaria",
             "repo": "le-git-graph",
-            "stars": 5856,
+            "stars": 5855,
             "topics": [
               "chrome-extension",
               "collaborate",
@@ -899,7 +899,7 @@
             "open_issues": 16,
             "owner": "musically-ut",
             "repo": "lovely-forks",
-            "stars": 677,
+            "stars": 679,
             "topics": [
               "addon",
               "chrome-extension",
@@ -1050,7 +1050,7 @@
             "open_issues": 28,
             "owner": "sindresorhus",
             "repo": "notifier-for-github",
-            "stars": 1995,
+            "stars": 1994,
             "topics": [
               "browser-extension",
               "chrome-extension",
@@ -1315,11 +1315,11 @@
             "id": 51769689,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-27T07:48:10Z",
-            "open_issues": 73,
+            "last_commit": "2026-11-28T16:58:15Z",
+            "open_issues": 78,
             "owner": "refined-github",
             "repo": "refined-github",
-            "stars": 32556,
+            "stars": 32557,
             "topics": [
               "browser-extension",
               "chrome-extension",
@@ -1537,7 +1537,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T22:45:23.037Z",
+    "last_updated": "2026-11-28T21:46:58.082Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of awesome browser extensions for GitHub.",
