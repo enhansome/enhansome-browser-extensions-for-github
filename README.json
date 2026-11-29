@@ -256,7 +256,7 @@
             "open_issues": 96,
             "owner": "pomber",
             "repo": "git-history",
-            "stars": 13680,
+            "stars": 13681,
             "topics": [
               "animation",
               "blame",
@@ -818,7 +818,7 @@
             "open_issues": 0,
             "owner": "jasonlong",
             "repo": "isometric-contributions",
-            "stars": 3708,
+            "stars": 3707,
             "topics": [
               "3d",
               "contributions",
@@ -899,7 +899,7 @@
             "open_issues": 16,
             "owner": "musically-ut",
             "repo": "lovely-forks",
-            "stars": 679,
+            "stars": 680,
             "topics": [
               "addon",
               "chrome-extension",
@@ -1050,7 +1050,7 @@
             "open_issues": 28,
             "owner": "sindresorhus",
             "repo": "notifier-for-github",
-            "stars": 1994,
+            "stars": 1996,
             "topics": [
               "browser-extension",
               "chrome-extension",
@@ -1315,11 +1315,11 @@
             "id": 51769689,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-28T16:58:15Z",
-            "open_issues": 78,
+            "last_commit": "2026-11-29T15:32:54Z",
+            "open_issues": 70,
             "owner": "refined-github",
             "repo": "refined-github",
-            "stars": 32557,
+            "stars": 32558,
             "topics": [
               "browser-extension",
               "chrome-extension",
@@ -1537,7 +1537,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T21:46:58.082Z",
+    "last_updated": "2026-11-29T21:49:54.986Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of awesome browser extensions for GitHub.",
